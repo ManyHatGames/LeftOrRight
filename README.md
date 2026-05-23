@@ -6,7 +6,7 @@ A Unity game I made in high school (around 2014). Published it on Google Play, b
 <p align="center">
   <img src="StartScreen.png" width="854" height="480"/>
   <img src="Gameplay.png" width="854" height="480"/>
-  <img src="Death.png" width="854" height="480"/>
-  <img src="EndScreen.png" width="854" height="480"/>
-  <img src="Shop.png" width="854" height="480"/>
+  <img src="Death.jpg" width="854" height="480"/>
+  <img src="EndScreen.jpg" width="854" height="480"/>
+  <img src="Shop.jpg" width="854" height="480"/>
 </p>
